@@ -1,86 +1,59 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Hey+there!+%F0%9F%91%8B;I%27m+Md+Zihan+Khan+Majlish;Finance+%7C+Econ+%7C+CS+%40+Schulich;Welcome+to+my+GitHub!" alt="Typing SVG" />
-</div>
+# Md Zihan Khan Majlish
+
+**Finance · Economics · Computer Science · Data & AI**  
+Schulich School of Business, York University · Toronto, Canada
+
+I’m **Md Zihan Khan Majlish**, a Schulich student building at the intersection of **finance, data, software, and AI**. My work spans financial analysis, portfolio tools, full-stack applications, process automation, dashboards, and industry projects completed with external organizations.
+
+[LinkedIn](https://www.linkedin.com/in/mdzihankhanmajlish) · [Portfolio repository](https://github.com/mzkmajlish/mdzihan.github.io) · [Email](mailto:zxhan123@schulich.yorku.ca)
+
+## Highlights
+
+- 🏆 **7th Nationally — University of Waterloo SAF Financial Literacy Competition (Dec 2022)**
+- 🎓 **Schulich School of Business, York University** — Finance, Economics & Computer Science
+- 🤖 **Intelligent Frontiers: Building the Next Generation of AI Agents for Enterprise** — IBM mentorship / RBC-sponsored applied AI program
+- 📊 Applied work across **financial analysis, analytics, process optimization, dashboards, automation, AI and software development**
+- 💼 Industry/project experience with organizations including **The Land Between, Brooks Signs, SalonScale, IEC Canada Mortgage & Finance, Med X Smart Solutions and Scorched Bonnets**
+
+## Selected Projects
+
+### [Robo-Advisor](https://github.com/mzkmajlish/Robo-Advisor)
+Python-based investing and portfolio analysis project using market data, statistics and portfolio construction concepts.
+
+### [CS & Finance Portfolio](https://github.com/mzkmajlish/CS-Finance-Portfolio)
+A collection of finance and computer-science projects demonstrating quantitative analysis, programming and applied problem solving.
+
+### [York University Course Planner / REM Redesign](https://github.com/mzkmajlish/York-Univesity-Course-Planner-REM-Redesign-)
+A product/UI project exploring a better university course-planning and enrolment experience.
+
+### [Snake Game — Polyglot](https://github.com/mzkmajlish/snake-game-polyglot)
+A programming project implementing the same core game concept across multiple languages.
+
+## Applied / Work-Integrated Projects
+
+- **Subcontractor Compliance Dashboard — Brooks Signs:** developed a contractor/subcontractor tracking solution and automation workflow.
+- **SalonScale Mobile App PoC Development:** contributed to a mobile product proof-of-concept through Riipen.
+- **The Land Between / Turtle Guardians:** completed market assessment and growth/marketing strategy work for a conservation-focused organization.
+- **Engage Impact Engine Lab:** worked on an applied AI / impact technology project through Advance Ontario and Riipen.
+- **VJDS International:** completed website / digital development work through Riipen.
+
+## Technical Toolkit
+
+**Programming:** Python · Java · JavaScript · C++ · SQL · HTML · CSS  
+**Data & Finance:** Excel · Power BI · Pandas · NumPy · financial modelling · portfolio analysis · dashboards  
+**Development:** React · Flask · Git · REST APIs · automation · testing/debugging  
+**Business:** market research · process optimization · financial analysis · strategy · presentations
+
+## Areas I’m Exploring
+
+Quantitative Finance · FinTech · Data Science · Product · AI/ML · Business Analytics · Investment & Risk Analytics · Software Engineering
+
+## Find Md Zihan Khan Majlish Online
+
+- **LinkedIn:** https://www.linkedin.com/in/mdzihankhanmajlish
+- **GitHub:** https://github.com/mzkmajlish
+- **Portfolio project:** https://github.com/mzkmajlish/mdzihan.github.io
 
 ---
 
-## 🧑‍💻 About Me:
-
-I'm **Md Zihan Khan Majlish**, a student at **Schulich School of Business, York University** studying **Finance, Economics, and Computer Science**. I'm passionate about combining my quantitative and technical skills across different domains, and currently drawn to fields that sit at the intersection of computer science and finance — where code meets capital. I'm keeping my options open and following what genuinely excites me.
-
-- 🎓 Finance, Economics & Computer Science @ **Schulich, York University**
-- 💡 Drawn to the space where **technology and finance collide**
-- 🔍 Exploring opportunities across **quant, fintech, and beyond**
-- 📬 Reach me at: **zxhan123@schulich.yorku.ca**
-
----
-
-## 🌟 Fun Fact:
-
-> *When I'm not crunching numbers or writing code, you'll probably find me on Fortnite. Everyone needs a vice.*
-
----
-
-## 🚀 Interests:
-
-- 💰 Financial Independence & Wealth Building
-- 💹 Investing & Financial Markets
-- 🤖 Machine Learning & Computer Science
-- 🌐 Web Development
-- ⚡ Hackathons & Competitions
-- 📊 Algorithmic Trading & Quantitative Finance
-- 📱 Doom Scrolling
-
----
-
-## 🛠️ Languages and Tools:
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-
-</div>
-
----
-
-## 📊 My Stats:
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=mzkmajlish&theme=tokyonight&border_radius=10&fire=DD2727)](https://git.io/streak-stats)
-
-<img src="https://github-readme-stats.vercel.app/api?username=mzkmajlish&show_icons=true&theme=tokyonight&border_radius=10&count_private=true&include_all_commits=true" alt="Zihan's GitHub Stats" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mzkmajlish&layout=compact&theme=tokyonight&border_radius=10" alt="Top Languages" />
-
-</div>
-
----
-
-## 🔗 Connect With Me:
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mdzihan)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zxhan123@schulich.yorku.ca)
-
-</div>
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=mzkmajlish&color=6C63FF&style=flat-square&label=Profile+Views" alt="Profile Views" />
-</div>
+*This GitHub profile belongs to **Md Zihan Khan Majlish**.*
