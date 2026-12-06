@@ -11,6 +11,7 @@ I'm Zihan, a third-year student at the Schulich School of Business (York Univers
 ## Other projects
 
 - [Market-neutral beverage pairs](https://github.com/mzkmajlish/market-neutral-beverage-pairs): my FINE 3310 research paper and code. I built a market-neutral portfolio from six beverage stocks and tested it on ten years of data it hadn't seen, with Fama-French regressions, GARCH value-at-risk and cointegration tests. The hedge held; the alpha didn't.
+- [Olist marketplace database](https://github.com/mzkmajlish/olist-marketplace-database): my version of our OMIS 3730 group project. A 12-table MySQL database built from Olist's 99,441 public orders, with triggers, an audit log and 11 business questions answered in SQL. The main finding: late orders average 2.27 stars against 4.29 on time.
 - [Tool Tracker Pro](https://github.com/mzkmajlish/tool-tracker-prototype-pro): a full-stack tool and equipment tracker (React, Node.js, Prisma) with QR codes, role-based logins, overdue reminders and PDF reports.
 - [Robo-Advisor](https://github.com/mzkmajlish/Robo-Advisor): the front end of a robo-advisor. You answer six questions and it builds an ETF portfolio with mean-variance optimization, then runs Monte Carlo paths and crash tests on it. The Python back end is still in progress.
 - [Snake in five languages](https://github.com/mzkmajlish/snake-game-polyglot): the same game in JavaScript, Python, C, Rust and Go. The web version is a PWA you can [play in the browser](https://mzkmajlish.github.io/snake-game-polyglot/).
@@ -32,4 +33,4 @@ I'm Zihan, a third-year student at the Schulich School of Business (York Univers
 
 ## Tools
 
-Python (pandas, NumPy, SciPy, statsmodels, Gurobi), SQL, Java, C and C++, JavaScript and TypeScript, React, FastAPI, Flask, Git, Excel and Power BI.
+Python (pandas, NumPy, SciPy, statsmodels, Gurobi), SQL (MySQL), Java, C and C++, JavaScript and TypeScript, React, FastAPI, Flask, Git, Excel and Power BI.
