@@ -1,59 +1,34 @@
 # Md Zihan Khan Majlish
 
-**Finance · Economics · Computer Science · Data & AI**  
-Schulich School of Business, York University · Toronto, Canada
+I'm Zihan, a third-year student at the Schulich School of Business (York University) in Toronto, studying Finance, Economics and Computer Science. Most of what I build is in Python: optimization models, portfolio tools and automation, plus a few full-stack apps for clients.
 
-I’m **Md Zihan Khan Majlish**, a Schulich student building at the intersection of **finance, data, software, and AI**. My work spans financial analysis, portfolio tools, full-stack applications, process automation, dashboards, and industry projects completed with external organizations.
+[LinkedIn](https://www.linkedin.com/in/mdzihankhanmajlish) · [Personal page](https://mzkmajlish.github.io) · [Email](mailto:zxhan123@schulich.yorku.ca)
 
-[LinkedIn](https://www.linkedin.com/in/mdzihankhanmajlish) · [Portfolio repository](https://github.com/mzkmajlish/mdzihan.github.io) · [Email](mailto:zxhan123@schulich.yorku.ca)
+## Latest: Who Gets the Kidney?
 
-## Highlights
+[who-gets-the-kidney](https://github.com/mzkmajlish/who-gets-the-kidney) is our final project for OMIS 4000 (Prescriptive Analytics), and it won the final presentations, which were judged by people from industry. I built the Python and Gurobi model that decides which kidney swaps to try. It looks at 228,262 possible swaps and gets the hardest-to-match patients 38% more expected transplants, at a cost of about 4% of total transplants. The code, report and slides are all in the repo.
 
-- 🏆 **7th Nationally — University of Waterloo SAF Financial Literacy Competition (Dec 2022)**
-- 🎓 **Schulich School of Business, York University** — Finance, Economics & Computer Science
-- 🤖 **Intelligent Frontiers: Building the Next Generation of AI Agents for Enterprise** — IBM mentorship / RBC-sponsored applied AI program
-- 📊 Applied work across **financial analysis, analytics, process optimization, dashboards, automation, AI and software development**
-- 💼 Industry/project experience with organizations including **The Land Between, Brooks Signs, SalonScale, IEC Canada Mortgage & Finance, Med X Smart Solutions and Scorched Bonnets**
+## Other projects
 
-## Selected Projects
+- [Tool Tracker Pro](https://github.com/mzkmajlish/tool-tracker-prototype-pro): a full-stack tool and equipment tracker (React, Node.js, Prisma) with QR codes, role-based logins, overdue reminders and PDF reports.
+- [Robo-Advisor](https://github.com/mzkmajlish/Robo-Advisor): the front end of a robo-advisor. You answer six questions and it builds an ETF portfolio with mean-variance optimization, then runs Monte Carlo paths and crash tests on it. The Python back end is still in progress.
+- [Snake in five languages](https://github.com/mzkmajlish/snake-game-polyglot): the same game in JavaScript, Python, C, Rust and Go. The web version is a PWA you can [play in the browser](https://mzkmajlish.github.io/snake-game-polyglot/).
+- [York REM redesign](https://github.com/mzkmajlish/York-University-Course-Planner-REM-Redesign): a redesign of York's course enrolment system, with search across 130+ real courses, an enrol and drop cart and degree tracking.
 
-### [Robo-Advisor](https://github.com/mzkmajlish/Robo-Advisor)
-Python-based investing and portfolio analysis project using market data, statistics and portfolio construction concepts.
+## Work with organizations
 
-### [CS & Finance Portfolio](https://github.com/mzkmajlish/CS-Finance-Portfolio)
-A collection of finance and computer-science projects demonstrating quantitative analysis, programming and applied problem solving.
+- The Land Between: market research and growth strategy for Turtle Guardians, including the case for a $200K turtle nursery raise.
+- The Engage Foundation: an offline app that turns a civic topic into an on-brand Instagram slide (DeepSeek R1, SDXL Turbo, FastAPI).
+- Brooks Signs: subcontractor compliance tracking and the automation behind it.
+- SalonScale: a mobile app proof of concept, through Riipen.
+- VJDS International: website work, through Riipen.
+- I've also done project work with IEC Canada Mortgage & Finance, Med X Smart Solutions and Scorched Bonnets.
 
-### [York University Course Planner / REM Redesign](https://github.com/mzkmajlish/York-Univesity-Course-Planner-REM-Redesign-)
-A product/UI project exploring a better university course-planning and enrolment experience.
+## Other highlights
 
-### [Snake Game — Polyglot](https://github.com/mzkmajlish/snake-game-polyglot)
-A programming project implementing the same core game concept across multiple languages.
+- CreditFlow: AI agents on IBM watsonx Orchestrate that draft commercial credit memos, built with my team in the IBM x York Intelligent Frontiers program.
+- 7th in Canada at the University of Waterloo SAF Financial Literacy Competition (2022).
 
-## Applied / Work-Integrated Projects
+## Tools
 
-- **Subcontractor Compliance Dashboard — Brooks Signs:** developed a contractor/subcontractor tracking solution and automation workflow.
-- **SalonScale Mobile App PoC Development:** contributed to a mobile product proof-of-concept through Riipen.
-- **The Land Between / Turtle Guardians:** completed market assessment and growth/marketing strategy work for a conservation-focused organization.
-- **Engage Impact Engine Lab:** worked on an applied AI / impact technology project through Advance Ontario and Riipen.
-- **VJDS International:** completed website / digital development work through Riipen.
-
-## Technical Toolkit
-
-**Programming:** Python · Java · JavaScript · C++ · SQL · HTML · CSS  
-**Data & Finance:** Excel · Power BI · Pandas · NumPy · financial modelling · portfolio analysis · dashboards  
-**Development:** React · Flask · Git · REST APIs · automation · testing/debugging  
-**Business:** market research · process optimization · financial analysis · strategy · presentations
-
-## Areas I’m Exploring
-
-Quantitative Finance · FinTech · Data Science · Product · AI/ML · Business Analytics · Investment & Risk Analytics · Software Engineering
-
-## Find Md Zihan Khan Majlish Online
-
-- **LinkedIn:** https://www.linkedin.com/in/mdzihankhanmajlish
-- **GitHub:** https://github.com/mzkmajlish
-- **Portfolio project:** https://github.com/mzkmajlish/mdzihan.github.io
-
----
-
-*This GitHub profile belongs to **Md Zihan Khan Majlish**.*
+Python (pandas, NumPy, SciPy, Gurobi), SQL, Java, C and C++, JavaScript and TypeScript, React, FastAPI, Flask, Git, Excel and Power BI.
