@@ -2,6 +2,8 @@
 
 I'm Zihan, a third-year student at the Schulich School of Business (York University) in Toronto, studying Finance, Economics and Computer Science. Most of what I build is in Python: optimization models, portfolio tools and automation, plus a few full-stack apps for clients.
 
+Starting this December I'm a Mitacs Accelerate intern at York's Lassonde School of Engineering, doing commercialization research for a thermophotovoltaic and wireless power technology. I'm also a research assistant in the Well-being Research Lab at Schulich.
+
 [LinkedIn](https://www.linkedin.com/in/mdzihankhanmajlish) · [Personal page](https://mzkmajlish.github.io) · [Email](mailto:zxhan123@schulich.yorku.ca)
 
 ## Latest: Who Gets the Kidney?
@@ -10,13 +12,21 @@ I'm Zihan, a third-year student at the Schulich School of Business (York Univers
 
 ## Other projects
 
+- [Olist marketplace database](https://github.com/mzkmajlish/olist-marketplace-database): my version of our OMIS 3730 group project. A 12-table MySQL database built from Olist's 99,441 public orders, with triggers, an audit log, a weekly on-time report as a stored procedure and 11 business questions answered in SQL. The main finding: late orders average 2.27 stars against 4.29 on time. The report and slides are in the repo.
 - [Market-neutral beverage pairs](https://github.com/mzkmajlish/market-neutral-beverage-pairs): my FINE 3310 research paper and code. I built a market-neutral portfolio from six beverage stocks and tested it on ten years of data it hadn't seen, with Fama-French regressions, GARCH value-at-risk and cointegration tests. The hedge held; the alpha didn't.
-- [Olist marketplace database](https://github.com/mzkmajlish/olist-marketplace-database): my version of our OMIS 3730 group project. A 12-table MySQL database built from Olist's 99,441 public orders, with triggers, an audit log and 11 business questions answered in SQL. The main finding: late orders average 2.27 stars against 4.29 on time.
 - [AR(5) daily returns](https://github.com/mzkmajlish/ar5-daily-returns): our FINE 3310 group assignment. An AR(5) and market model for the S&P 500 and Intel over ten years, estimated in both Python and Excel, with the two checked against each other on 268 statistics. Past returns explain 3.5% of the S&P 500's next-day move, and the model calls direction worse than guessing "up" every day.
 - [Tool Tracker Pro](https://github.com/mzkmajlish/tool-tracker-prototype-pro): a full-stack tool and equipment tracker (React, Node.js, Prisma) with QR codes, role-based logins, overdue reminders and PDF reports.
 - [Robo-Advisor](https://github.com/mzkmajlish/Robo-Advisor): the front end of a robo-advisor. You answer six questions and it builds an ETF portfolio with mean-variance optimization, then runs Monte Carlo paths and crash tests on it. The Python back end is still in progress.
 - [Snake in five languages](https://github.com/mzkmajlish/snake-game-polyglot): the same game in JavaScript, Python, C, Rust and Go. The web version is a PWA you can [play in the browser](https://mzkmajlish.github.io/snake-game-polyglot/).
 - [York REM redesign](https://github.com/mzkmajlish/York-University-Course-Planner-REM-Redesign): a redesign of York's course enrolment system, with search across 130+ real courses, an enrol and drop cart and degree tracking.
+
+## Research and finance work
+
+- derivparse, as a research assistant to Prof. Chengcheng Huang (Schulich): a Python pipeline that crawls SEC EDGAR 10-K and 10-Q filings and pulls out the derivative-disclosure tables for an S&P 500 sample, 2007 to 2026. The full re-crawl parsed 230,615 tables.
+- Risk Analytics Institute: I designed a market-risk reporting system for the institute (VaR, expected shortfall, drawdowns, stress tests and KRIs) on a data platform fed by FRED, Bank of Canada, Cboe and U.S. Treasury data.
+- Well-being Research Lab (Prof. Nicole Mead): a hand-coded Reddit dataset and coding guide on paid shortcuts and moral judgment.
+- Roots Funding: market research, competitive analysis and Excel models for an institutional private markets platform.
+- Project Destined: underwrote commercial real estate deals (cap rates, NOI, IRR) for the Brookfield Properties Global Real Estate Investments Cup.
 
 ## Work with organizations
 
@@ -30,8 +40,11 @@ I'm Zihan, a third-year student at the Schulich School of Business (York Univers
 ## Other highlights
 
 - CreditFlow: AI agents on IBM watsonx Orchestrate that draft commercial credit memos, built with my team in the IBM x York Intelligent Frontiers program.
+- On a Schulich team in the 2026-27 CFA Institute Research Challenge.
+- Schulich Entrance Scholarship ($16,000) and TD Scholarship ($2,500).
 - 7th in Canada at the University of Waterloo SAF Financial Literacy Competition (2022).
+- AWS Certified Cloud Practitioner and Bloomberg Market Concepts.
 
 ## Tools
 
-Python (pandas, NumPy, SciPy, statsmodels, Gurobi), SQL (MySQL), Java, C and C++, JavaScript and TypeScript, React, FastAPI, Flask, Git, Excel and Power BI.
+Python (pandas, NumPy, SciPy, statsmodels, Gurobi), SQL (MySQL, PostgreSQL, SQLite), R, Java, C and C++, JavaScript and TypeScript, React, FastAPI, Flask, Git, Docker, AWS, Excel and Power BI, Bloomberg and Capital IQ.
