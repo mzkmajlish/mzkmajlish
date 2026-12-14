@@ -14,6 +14,7 @@ Starting this December I'm a Mitacs Accelerate intern at York's Lassonde School 
 
 - [Olist marketplace database](https://github.com/mzkmajlish/olist-marketplace-database): my version of our OMIS 3730 group project. A 12-table MySQL database built from Olist's 99,441 public orders, with triggers, an audit log, a weekly on-time report as a stored procedure and 11 business questions answered in SQL. The main finding: late orders average 2.27 stars against 4.29 on time. The report and slides are in the repo.
 - [Market-neutral beverage pairs](https://github.com/mzkmajlish/market-neutral-beverage-pairs): my FINE 3310 research paper and code. I built a market-neutral portfolio from six beverage stocks and tested it on ten years of data it hadn't seen, with Fama-French regressions, GARCH value-at-risk and cointegration tests. The hedge held; the alpha didn't.
+- [CreditFlow](https://github.com/mzkmajlish/creditflow): my team's project from the IBM x York Intelligent Frontiers program, on commercial lending at CIBC. Agents draft the credit memo and a credit officer makes the call. The repo has the browser prototype I built, our pitch deck and stills from the watsonx Orchestrate demo. You can [try the prototype here](https://mzkmajlish.github.io/creditflow/).
 - [AR(5) daily returns](https://github.com/mzkmajlish/ar5-daily-returns): my FINE 3310 Group Assignment 1. An AR(5) and market model for the S&P 500 and Intel over ten years, estimated in both Python and Excel, with the two checked against each other on 268 statistics. Past returns explain 3.5% of the S&P 500's next-day move, and the model calls direction worse than guessing "up" every day.
 - [Tool Tracker Pro](https://github.com/mzkmajlish/tool-tracker-prototype-pro): a full-stack tool and equipment tracker (React, Node.js, Prisma) with QR codes, role-based logins, overdue reminders and PDF reports.
 - [Robo-Advisor](https://github.com/mzkmajlish/Robo-Advisor): a robo-advisor that runs in the browser. Six questions put you in one of five risk profiles, it builds an ETF portfolio for Canada or the US, then runs 600 Monte Carlo paths and five crash tests on it. You can [try it here](https://mzkmajlish.github.io/Robo-Advisor/).
@@ -39,9 +40,8 @@ Starting this December I'm a Mitacs Accelerate intern at York's Lassonde School 
 
 ## Other highlights
 
-- CreditFlow: AI agents on IBM watsonx Orchestrate that draft commercial credit memos, built with my team in the IBM x York Intelligent Frontiers program.
 - On a Schulich team in the 2026-27 CFA Institute Research Challenge.
-- Schulich Entrance Scholarship ($16,000) and TD Scholarship ($2,500).
+- Schulich Entrance Scholarship ($16,000), TD Scholarship ($2,500) and Kenaidan Contracting Award ($2,000).
 - 7th in Canada at the University of Waterloo SAF Financial Literacy Competition (2022).
 - AWS Certified Cloud Practitioner and Bloomberg Market Concepts.
 
