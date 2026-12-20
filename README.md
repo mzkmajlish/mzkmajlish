@@ -2,13 +2,13 @@
 
 I'm Zihan, a third-year student at the Schulich School of Business (York University) in Toronto, studying Finance, Economics and Computer Science. Most of what I build is in Python: optimization models, portfolio tools and automation, plus a few full-stack apps for clients.
 
-Starting this December I'm a Mitacs Accelerate intern at York's Lassonde School of Engineering, doing commercialization research for a thermophotovoltaic and wireless power technology. I'm also a research assistant in the Well-being Research Lab at Schulich.
+Since December 2026 I've been a Mitacs Accelerate intern at York's Lassonde School of Engineering, doing commercialization research for a thermophotovoltaic and wireless power technology. I'm also a research assistant in the Well-being Research Lab at Schulich.
 
 [LinkedIn](https://www.linkedin.com/in/mdzihankhanmajlish) · [Personal page](https://mzkmajlish.github.io) · [Email](mailto:zxhan123@schulich.yorku.ca)
 
 ## Latest: Who Gets the Kidney?
 
-[who-gets-the-kidney](https://github.com/mzkmajlish/who-gets-the-kidney) is our final project for OMIS 4000 (Prescriptive Analytics), and it won the final presentations, which were judged by people from industry. I built the Python and Gurobi model that decides which kidney swaps to try. It looks at 228,262 possible swaps and gets the hardest-to-match patients 38% more expected transplants, at a cost of about 4% of total transplants. The code, report and slides are all in the repo.
+[who-gets-the-kidney](https://github.com/mzkmajlish/who-gets-the-kidney) is our final project for OMIS 4000 (Prescriptive Analytics), and it won the final presentations, which were judged by people from industry. I built the Python and Gurobi model that decides which kidney swaps to try. It looks at 228,262 possible swaps and gets the hardest-to-match patients 38% more expected transplants, at a cost of about 4% of total transplants. The code, report and slides are all in the repo, along with a made-up sample pool so anyone can run the model.
 
 ## Other projects
 
@@ -41,6 +41,7 @@ Starting this December I'm a Mitacs Accelerate intern at York's Lassonde School 
 ## Other highlights
 
 - On a Schulich team in the 2026-27 CFA Institute Research Challenge.
+- UNHack 2026 (YSpace, York University): I did the market research, competitor analysis and business model for PathFinder, our team's AI career roadmap app.
 - Schulich Entrance Scholarship ($16,000), TD Scholarship ($2,500) and Kenaidan Contracting Award ($2,000).
 - 7th in Canada at the University of Waterloo SAF Financial Literacy Competition (2022).
 - AWS Certified Cloud Practitioner and Bloomberg Market Concepts.
