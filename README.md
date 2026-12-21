@@ -19,7 +19,7 @@ Since December 2026 I've been a Mitacs Accelerate intern at York's Lassonde Scho
 - [Tool Tracker Pro](https://github.com/mzkmajlish/tool-tracker-prototype-pro): a full-stack tool and equipment tracker (React, Node.js, Prisma) with QR codes, role-based logins, overdue reminders and PDF reports.
 - [Robo-Advisor](https://github.com/mzkmajlish/Robo-Advisor): a robo-advisor that runs in the browser. Six questions put you in one of five risk profiles, it builds an ETF portfolio for Canada or the US, then runs 600 Monte Carlo paths and five crash tests on it. You can [try it here](https://mzkmajlish.github.io/Robo-Advisor/).
 - [Snake in five languages](https://github.com/mzkmajlish/snake-game-polyglot): the same game in JavaScript, Python, C, Rust and Go. The web version is a PWA you can [play in the browser](https://mzkmajlish.github.io/snake-game-polyglot/).
-- [York REM redesign](https://github.com/mzkmajlish/York-University-Course-Planner-REM-Redesign): a redesign of York's course enrolment system. It loads 2,550 real York courses and adds conflict checks, waitlists, a weekly timetable with calendar export and degree tracking.
+- [York REM redesign](https://github.com/mzkmajlish/York-University-Course-Planner-REM-Redesign): a redesign of York's course enrolment system. It loads 3,236 real York courses from 31 departments and adds conflict checks, waitlists, a weekly timetable with calendar export and degree tracking.
 
 ## Research and finance work
 
